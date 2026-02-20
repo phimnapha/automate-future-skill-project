@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.1.1 (Python 3.11.4 on darwin)" generated="20260220 08:52:41.480" rpa="false" schemaversion="4">
+<suite id="s1" name="RegisterTestcases" source="/Users/513007828/Desktop/Automate_Future-Skill-Project/testcases/RegisterTestcases.robot">
+<kw name="Open Browser" library="SeleniumLibrary" type="SETUP">
+<arg>${baseUrl}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20260220 08:52:41.601" level="INFO">Opening browser 'chrome' to base url 'https://futureskill.co/'.</msg>
+<status status="PASS" starttime="20260220 08:52:41.600" endtime="20260220 08:52:48.824"/>
+</kw>
+<test id="s1-t1" name="As a user, I want to register success" line="12">
+<kw name="When user register to future skill platform with ${email} ${firstName} ${lastName} ${phoneNumber} ${newPassWord} ${confirmPassword}" library="RegisterPageKeywords" sourcename="user register to future skill platform with ${email} ${firstName} ${lastName} ${phoneNumber} ${newPassWord} ${confirmPassword}">
+<kw name="Wait until element is ready then click element" library="CommonKeywords">
+<arg>xpath=//button[text()="สมัครสมาชิก"]</arg>
+<kw name="Wait Until Keyword Succeeds" library="BuiltIn">
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Click Element</arg>
+<arg>${locator}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20260220 08:52:48.826" level="INFO">Clicking element 'xpath=//button[text()="สมัครสมาชิก"]'.</msg>
+<msg timestamp="20260220 08:52:50.770" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg timestamp="20260220 08:52:50.770" level="FAIL">Element with locator 'xpath=//button[text()="สมัครสมาชิก"]' not found.</msg>
+<status status="FAIL" starttime="20260220 08:52:48.826" endtime="20260220 08:52:50.775"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20260220 08:52:52.779" level="INFO">Clicking element 'xpath=//button[text()="สมัครสมาชิก"]'.</msg>
+<status status="PASS" starttime="20260220 08:52:52.777" endtime="20260220 08:52:54.053"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:48.826" endtime="20260220 08:52:54.053"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:48.826" endtime="20260220 08:52:54.054"/>
+</kw>
+<kw name="Wait until element is ready then input text" library="CommonKeywords">
+<arg>name=email</arg>
+<arg>${email}</arg>
+<kw name="Wait Until Keyword Succeeds" library="BuiltIn">
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Input Text</arg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260220 08:52:54.055" level="INFO">Typing text 'testregister@gmail.com' into text field 'name=email'.</msg>
+<status status="PASS" starttime="20260220 08:52:54.055" endtime="20260220 08:52:54.199"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.054" endtime="20260220 08:52:54.199"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.054" endtime="20260220 08:52:54.199"/>
+</kw>
+<kw name="Wait until element is ready then input text" library="CommonKeywords">
+<arg>name=firstName</arg>
+<arg>${firstName}</arg>
+<kw name="Wait Until Keyword Succeeds" library="BuiltIn">
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Input Text</arg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260220 08:52:54.200" level="INFO">Typing text 'Phimnapha' into text field 'name=firstName'.</msg>
+<status status="PASS" starttime="20260220 08:52:54.199" endtime="20260220 08:52:54.249"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.199" endtime="20260220 08:52:54.249"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.199" endtime="20260220 08:52:54.249"/>
+</kw>
+<kw name="Wait until element is ready then input text" library="CommonKeywords">
+<arg>name=lastName</arg>
+<arg>${lastName}</arg>
+<kw name="Wait Until Keyword Succeeds" library="BuiltIn">
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Input Text</arg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260220 08:52:54.250" level="INFO">Typing text 'Khumphaiphuean' into text field 'name=lastName'.</msg>
+<status status="PASS" starttime="20260220 08:52:54.249" endtime="20260220 08:52:54.294"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.249" endtime="20260220 08:52:54.294"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.249" endtime="20260220 08:52:54.294"/>
+</kw>
+<kw name="Wait until element is ready then input text" library="CommonKeywords">
+<arg>name=phoneNumber</arg>
+<arg>${phoneNumber}</arg>
+<kw name="Wait Until Keyword Succeeds" library="BuiltIn">
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Input Text</arg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260220 08:52:54.294" level="INFO">Typing text '0977700077' into text field 'name=phoneNumber'.</msg>
+<status status="PASS" starttime="20260220 08:52:54.294" endtime="20260220 08:52:54.333"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.294" endtime="20260220 08:52:54.333"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.294" endtime="20260220 08:52:54.333"/>
+</kw>
+<kw name="Wait until element is ready then input text" library="CommonKeywords">
+<arg>name=newPassword</arg>
+<arg>${newPassword}</arg>
+<kw name="Wait Until Keyword Succeeds" library="BuiltIn">
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Input Text</arg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260220 08:52:54.334" level="INFO">Typing text 'TESTtest12' into text field 'name=newPassword'.</msg>
+<status status="PASS" starttime="20260220 08:52:54.334" endtime="20260220 08:52:54.378"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.334" endtime="20260220 08:52:54.378"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.333" endtime="20260220 08:52:54.378"/>
+</kw>
+<kw name="Wait until element is ready then input text" library="CommonKeywords">
+<arg>name=confirmPassword</arg>
+<arg>${confirmPassword}</arg>
+<kw name="Wait Until Keyword Succeeds" library="BuiltIn">
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Input Text</arg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20260220 08:52:54.379" level="INFO">Typing text 'TESTtest12' into text field 'name=confirmPassword'.</msg>
+<status status="PASS" starttime="20260220 08:52:54.379" endtime="20260220 08:52:54.413"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.379" endtime="20260220 08:52:54.413"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.379" endtime="20260220 08:52:54.414"/>
+</kw>
+<kw name="Wait until element is ready then click element" library="CommonKeywords">
+<arg>name=consent</arg>
+<kw name="Wait Until Keyword Succeeds" library="BuiltIn">
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Click Element</arg>
+<arg>${locator}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20260220 08:52:54.414" level="INFO">Clicking element 'name=consent'.</msg>
+<status status="PASS" starttime="20260220 08:52:54.414" endtime="20260220 08:52:54.456"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.414" endtime="20260220 08:52:54.456"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.414" endtime="20260220 08:52:54.456"/>
+</kw>
+<kw name="Wait until element is ready then click element" library="CommonKeywords">
+<arg>xpath=//button[text()="สมัครสมาชิก"]</arg>
+<kw name="Wait Until Keyword Succeeds" library="BuiltIn">
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Click Element</arg>
+<arg>${locator}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20260220 08:52:54.457" level="INFO">Clicking element 'xpath=//button[text()="สมัครสมาชิก"]'.</msg>
+<status status="PASS" starttime="20260220 08:52:54.456" endtime="20260220 08:52:54.514"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.456" endtime="20260220 08:52:54.514"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.456" endtime="20260220 08:52:54.514"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:48.825" endtime="20260220 08:52:54.514"/>
+</kw>
+<kw name="Then future skill should display otp page after rerister with message &quot;ระบบได้ส่งรหัส OTP ไปยังเบอร์โทรศัพท์&quot;" library="RegisterPageKeywords" sourcename="future skill should display otp page after rerister with message &quot;${expected_message}&quot;">
+<kw name="Wait until page contains element then verify text" library="CommonKeywords">
+<arg>${expected_message}</arg>
+<kw name="Wait Until Keyword Succeeds" library="BuiltIn">
+<arg>5x</arg>
+<arg>2s</arg>
+<arg>Page Should Contain</arg>
+<arg>${expected_text}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<kw name="Page Should Contain" library="SeleniumLibrary">
+<arg>${expected_text}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<msg timestamp="20260220 08:52:54.737" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg timestamp="20260220 08:52:54.737" level="FAIL">StaleElementReferenceException: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=145.0.7632.109); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+0   chromedriver                        0x00000001052dfd84 cxxbridge1$str$ptr + 3127864
+1   chromedriver                        0x00000001052d8174 cxxbridge1$str$ptr + 3096104
+2   chromedriver                        0x0000000104db59f4 _RNvCsdExgN8vFLbb_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 75356
+3   chromedriver                        0x0000000104dbb96c _RNvCsdExgN8vFLbb_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 99796
+4   chromedriver                        0x0000000104dbdbec _RNvCsdExgN8vFLbb_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 108628
+5   chromedriver                        0x0000000104dbdca4 _RNvCsdExgN8vFLbb_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 108812
+6   chromedriver                        0x0000000104e00bb0 _RNvCsdExgN8vFLbb_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 383000
+7   chromedriver                        0x0000000104e3e5f4 _RNvCsdExgN8vFLbb_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635484
+8   chromedriver                        0x0000000104e3cb8c _RNvCsdExgN8vFLbb_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 628724
+9   chromedriver                        0x0000000104df22bc _RNvCsdExgN8vFLbb_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 323364
+10  chromedriver                        0x000000010529e8a8 cxxbridge1$str$ptr + 2860380
+11  chromedriver                        0x00000001052a1fe8 cxxbridge1$str$ptr + 2874524
+12  chromedriver                        0x0000000105283cc4 cxxbridge1$str$ptr + 2750840
+13  chromedriver                        0x00000001052a286c cxxbridge1$str$ptr + 2876704
+14  chromedriver                        0x00000001052742cc cxxbridge1$str$ptr + 2686848
+15  chromedriver                        0x00000001052c6f68 cxxbridge1$str$ptr + 3025948
+16  chromedriver                        0x00000001052c70e4 cxxbridge1$str$ptr + 3026328
+17  chromedriver                        0x00000001052d7dcc cxxbridge1$str$ptr + 3095168
+18  libsystem_pthread.dylib             0x00000001807c7c08 _pthread_start + 136
+19  libsystem_pthread.dylib             0x00000001807c2ba8 thread_start + 8
+</msg>
+<status status="FAIL" starttime="20260220 08:52:54.515" endtime="20260220 08:52:54.739"/>
+</kw>
+<kw name="Page Should Contain" library="SeleniumLibrary">
+<arg>${expected_text}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<msg timestamp="20260220 08:52:56.752" level="INFO">Current page contains text 'ระบบได้ส่งรหัส OTP ไปยังเบอร์โทรศัพท์'.</msg>
+<status status="PASS" starttime="20260220 08:52:56.740" endtime="20260220 08:52:56.752"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.515" endtime="20260220 08:52:56.752"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.515" endtime="20260220 08:52:56.752"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:54.514" endtime="20260220 08:52:56.752"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:48.824" endtime="20260220 08:52:56.752"/>
+</test>
+<kw name="Close Browser" library="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20260220 08:52:56.753" endtime="20260220 08:52:56.955"/>
+</kw>
+<status status="PASS" starttime="20260220 08:52:41.481" endtime="20260220 08:52:56.955"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="RegisterTestcases">RegisterTestcases</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
